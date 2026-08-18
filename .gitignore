@@ -1,0 +1,8 @@
+.venv/*
+*.aux
+*.toc
+smck_paper.pdf
+*.bbl
+*.blg
+*.log
+*.out
